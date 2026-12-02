@@ -4,7 +4,7 @@
 
 This repository contains the code for the BeeVision paper by Shoaib Ahmmad, Jewel Woodcock and Sulaymon Eshkabilov (Department of Agricultural and Biosystems Engineering, North Dakota State University). The paper describes the method, the evaluation and the behavioral analyses in full, and is available as a preprint on SSRN:
 
-**Paper:** [https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7592577](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7592577)
+**Paper:** [https://doi.org/10.1016/j.atech.2026.102788)
  
 ---
  
